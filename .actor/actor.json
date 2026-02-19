@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "levels-fyi-salary-parser",
+  "title": "Levels.fyi Salary Parser",
+  "description": "Scrapes salary data (Base, Stock/yr, Bonus, Level, Years exp) from Levels.fyi company salary pages. Accepts direct URLs; uses the site's .md API when possible, falls back to Playwright for full tables.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-crawlee-playwright-camoufox",
+    "generatedBy": "Cursor with Claude"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

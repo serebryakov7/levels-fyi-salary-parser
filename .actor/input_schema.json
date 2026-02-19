@@ -1,0 +1,44 @@
+{
+  "title": "Levels.fyi Salary Parser",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Salary page URLs",
+      "type": "array",
+      "description": "Ссылки на страницы зарплат Levels.fyi, например: https://www.levels.fyi/companies/indriver/salaries/software-engineer?country=63&offset=0",
+      "items": { "type": "string" },
+      "editor": "stringList"
+    },
+    "maxItems": {
+      "title": "Max items",
+      "type": "integer",
+      "description": "Ограничение количества записей на выходе (0 = без лимита).",
+      "default": 0,
+      "minimum": 0
+    },
+    "useApifyProxy": {
+      "title": "Use Apify Proxy",
+      "type": "boolean",
+      "description": "Использовать Apify Proxy для обхода ограничений.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max concurrency",
+      "type": "integer",
+      "description": "Максимальное число одновременных запросов (вкладок).",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 10
+    },
+    "maxRequestsPerMinute": {
+      "title": "Max requests per minute",
+      "type": "integer",
+      "description": "Ограничение числа запросов в минуту (rate limiting).",
+      "default": 20,
+      "minimum": 1
+    }
+  },
+  "required": ["startUrls"],
+  "additionalProperties": false
+}

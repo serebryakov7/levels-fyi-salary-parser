@@ -1,0 +1,10 @@
+{
+  "startUrls": [
+    "https://www.levels.fyi/companies/exness/salaries/data-analyst?country=63",
+    "https://www.levels.fyi/companies/indriver/salaries/software-engineer?country=63&offset=0"
+  ],
+  "maxItems": 0,
+  "useApifyProxy": true,
+  "maxConcurrency": 2,
+  "maxRequestsPerMinute": 20
+}

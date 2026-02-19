@@ -1,0 +1,78 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "companySlug",
+          "companyName",
+          "positionSlug",
+          "location",
+          "locationIso",
+          "level",
+          "base",
+          "stockPerYear",
+          "bonus",
+          "yearsAtCompany",
+          "yearsExp",
+          "sourceUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "companySlug": {
+            "label": "Company (slug)",
+            "format": "text"
+          },
+          "companyName": {
+            "label": "Company name",
+            "format": "text"
+          },
+          "positionSlug": {
+            "label": "Position",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "locationIso": {
+            "label": "Location (ISO)",
+            "format": "text"
+          },
+          "level": {
+            "label": "Level",
+            "format": "text"
+          },
+          "base": {
+            "label": "Base",
+            "format": "object"
+          },
+          "stockPerYear": {
+            "label": "Stock (/yr)",
+            "format": "object"
+          },
+          "bonus": {
+            "label": "Bonus",
+            "format": "object"
+          },
+          "yearsAtCompany": {
+            "label": "Years at company",
+            "format": "text"
+          },
+          "yearsExp": {
+            "label": "Years exp",
+            "format": "text"
+          },
+          "sourceUrl": {
+            "label": "Source",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
